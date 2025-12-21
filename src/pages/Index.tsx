@@ -1,13 +1,42 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import { Helmet } from "react-helmet-async";
+import Header from "@/components/Header";
+import Hero from "@/components/Hero";
+import WhoIsThisFor from "@/components/WhoIsThisFor";
+import WhatsIncluded from "@/components/WhatsIncluded";
+import WhyThisMatters from "@/components/WhyThisMatters";
+import WhatYouGet from "@/components/WhatYouGet";
+import CTA from "@/components/CTA";
+import Footer from "@/components/Footer";
 
 const Index = () => {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-background">
-      <div className="text-center">
-        <h1 className="mb-4 text-4xl font-bold">Welcome to Your Blank App</h1>
-        <p className="text-xl text-muted-foreground">Start building your amazing project here!</p>
+    <>
+      <Helmet>
+        <title>Site Feasibility & Protection Reports | SiteCertainty</title>
+        <meta
+          name="description"
+          content="Get pre-design certainty before spending on architects. Comprehensive site feasibility reports including town planning, geotechnical surveys, and infrastructure assessment."
+        />
+        <meta
+          name="keywords"
+          content="site feasibility, town planning, geotechnical report, property development, building assessment, site constraints"
+        />
+        <link rel="canonical" href="https://sitecertainty.com" />
+      </Helmet>
+
+      <div className="min-h-screen bg-background">
+        <Header />
+        <main className="pt-16 md:pt-20">
+          <Hero />
+          <WhoIsThisFor />
+          <WhatsIncluded />
+          <WhyThisMatters />
+          <WhatYouGet />
+          <CTA />
+        </main>
+        <Footer />
       </div>
-    </div>
+    </>
   );
 };
 
