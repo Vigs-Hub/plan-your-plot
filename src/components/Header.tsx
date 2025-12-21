@@ -1,0 +1,25 @@
+import { Button } from "@/components/ui/button";
+import { Shield } from "lucide-react";
+
+const Header = () => {
+  return (
+    <header className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border/50">
+      <div className="container-wide px-6 md:px-8 lg:px-12">
+        <div className="flex items-center justify-between h-16 md:h-20">
+          {/* Logo */}
+          <a href="/" className="flex items-center gap-2">
+            <Shield className="w-6 h-6 text-accent" />
+            <span className="font-display text-xl text-foreground">SiteCertainty</span>
+          </a>
+
+          {/* CTA */}
+          <Button variant="cta" size="default">
+            Get Started
+          </Button>
+        </div>
+      </div>
+    </header>
+  );
+};
+
+export default Header;
