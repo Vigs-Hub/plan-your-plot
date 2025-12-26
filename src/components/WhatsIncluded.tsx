@@ -36,7 +36,7 @@ const categories = [
 
 const WhatsIncluded = () => {
   return (
-    <section className="section-padding bg-primary text-primary-foreground">
+    <section id="whats-included" className="section-padding bg-primary text-primary-foreground scroll-mt-20">
       <div className="container-wide">
         <div className="text-center mb-16">
           <span className="text-sm font-medium text-accent uppercase tracking-wider mb-4 block">
