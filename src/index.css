@@ -6,66 +6,64 @@
 
 @layer base {
   :root {
-    --background: 40 20% 98%;
-    --foreground: 220 25% 12%;
+    --background: 0 0% 100%;
+    --foreground: 220 20% 15%;
 
     --card: 0 0% 100%;
-    --card-foreground: 220 25% 12%;
+    --card-foreground: 220 20% 15%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 220 25% 12%;
+    --popover-foreground: 220 20% 15%;
 
-    --primary: 220 20% 18%;
-    --primary-foreground: 40 20% 98%;
+    --primary: 24 95% 53%;
+    --primary-foreground: 0 0% 100%;
 
-    --secondary: 40 30% 94%;
-    --secondary-foreground: 220 25% 12%;
+    --secondary: 30 20% 96%;
+    --secondary-foreground: 220 20% 15%;
 
-    --muted: 40 15% 92%;
+    --muted: 30 15% 94%;
     --muted-foreground: 220 10% 45%;
 
-    --accent: 38 92% 50%;
-    --accent-foreground: 220 25% 12%;
+    --accent: 24 95% 53%;
+    --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive-foreground: 0 0% 100%;
 
-    --border: 40 15% 88%;
-    --input: 40 15% 88%;
-    --ring: 38 92% 50%;
+    --border: 30 15% 88%;
+    --input: 30 15% 88%;
+    --ring: 24 95% 53%;
 
     --radius: 0.5rem;
 
     /* Custom tokens */
-    --amber: 38 92% 50%;
-    --amber-glow: 38 92% 60%;
-    --slate-deep: 220 25% 12%;
-    --slate-mid: 220 15% 30%;
-    --warm-white: 40 20% 98%;
-    --warm-cream: 40 30% 94%;
+    --orange: 24 95% 53%;
+    --orange-glow: 24 95% 63%;
+    --slate-deep: 220 20% 15%;
+    --slate-mid: 220 15% 35%;
 
     /* Gradients */
-    --gradient-hero: linear-gradient(180deg, hsl(40 20% 98%) 0%, hsl(40 30% 94%) 100%);
-    --gradient-accent: linear-gradient(135deg, hsl(38 92% 50%) 0%, hsl(32 90% 45%) 100%);
-    --gradient-dark: linear-gradient(180deg, hsl(220 25% 12%) 0%, hsl(220 20% 18%) 100%);
+    --gradient-hero: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(30 20% 97%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(24 95% 53%) 0%, hsl(20 90% 48%) 100%);
+    --gradient-dark: linear-gradient(180deg, hsl(220 20% 15%) 0%, hsl(220 20% 20%) 100%);
 
     /* Shadows */
-    --shadow-soft: 0 4px 24px -4px hsl(220 25% 12% / 0.08);
-    --shadow-accent: 0 8px 32px -8px hsl(38 92% 50% / 0.3);
-    --shadow-card: 0 2px 12px -2px hsl(220 25% 12% / 0.06);
+    --shadow-soft: 0 4px 24px -4px hsl(220 20% 15% / 0.08);
+    --shadow-accent: 0 8px 32px -8px hsl(24 95% 53% / 0.3);
+    --shadow-card: 0 2px 12px -2px hsl(220 20% 15% / 0.06);
 
     /* Fonts */
     --font-display: 'Instrument Serif', serif;
     --font-body: 'DM Sans', sans-serif;
 
     --sidebar-background: 0 0% 98%;
-    --sidebar-foreground: 240 5.3% 26.1%;
-    --sidebar-primary: 240 5.9% 10%;
-    --sidebar-primary-foreground: 0 0% 98%;
-    --sidebar-accent: 240 4.8% 95.9%;
-    --sidebar-accent-foreground: 240 5.9% 10%;
-    --sidebar-border: 220 13% 91%;
-    --sidebar-ring: 217.2 91.2% 59.8%;
+    --sidebar-foreground: 220 15% 30%;
+    --sidebar-primary: 24 95% 53%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 30 20% 96%;
+    --sidebar-accent-foreground: 220 20% 15%;
+    --sidebar-border: 30 15% 90%;
+    --sidebar-ring: 24 95% 53%;
   }
 
   .dark {
