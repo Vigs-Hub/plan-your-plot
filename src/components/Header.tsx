@@ -11,11 +11,18 @@ const Header = () => {
             <Shield className="w-6 h-6 text-accent" />
             <span className="font-display text-xl text-foreground">SiteCertainty</span>
           </a>
-
-          {/* CTA */}
-          <Button variant="cta" size="default">
-            Get Started
-          </Button>
+          {/* Navigation */}
+          <div className="flex items-center gap-6">
+            <a 
+              href="#whats-included" 
+              className="hidden md:block text-sm font-body text-muted-foreground hover:text-foreground transition-colors"
+            >
+              See What's Included
+            </a>
+            <Button variant="cta" size="default">
+              Get Started
+            </Button>
+          </div>
         </div>
       </div>
     </header>
