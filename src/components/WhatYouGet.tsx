@@ -17,6 +17,14 @@ const outcomes = [
     title: "Your Next Steps",
     description: "A clear path forward, whatever you decide",
   },
+  {
+    title: "Clarity on Costs",
+    description: "Real numbers to plan your budget with confidence",
+  },
+  {
+    title: "Faster Approvals",
+    description: "Avoid delays with council-ready documentation",
+  },
 ];
 
 const WhatYouGet = () => {
