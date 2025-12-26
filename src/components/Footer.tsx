@@ -11,7 +11,7 @@ const Footer = () => {
           </div>
 
           <p className="text-sm text-muted-foreground font-body text-center md:text-right">
-            © {new Date().getFullYear()} SiteCertainty. Pre-design certainty for property development.
+            © 2025 Vision Unlimited IP All Rights Reserved.
           </p>
         </div>
       </div>
