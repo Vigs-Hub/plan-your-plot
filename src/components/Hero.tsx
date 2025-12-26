@@ -47,7 +47,7 @@ const Hero = () => {
           <div className="flex flex-col sm:flex-row gap-4 opacity-0 animate-fade-up animation-delay-400">
             <Button variant="hero" size="xl" asChild>
               <Link to="/request-assessment">
-                Get Your Site Feasibility Pack
+                Request Your Site Assessment
                 <ArrowRight className="w-5 h-5" />
               </Link>
             </Button>
