@@ -40,7 +40,7 @@ const faqs = [
 
 const FAQ = () => {
   return (
-    <section className="section-padding bg-muted/30">
+    <section className="section-padding bg-accent/20">
       <div className="container-narrow">
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-display font-bold text-foreground mb-4">
