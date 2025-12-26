@@ -48,9 +48,6 @@ const Hero = () => {
               Get Your Site Feasibility Pack
               <ArrowRight className="w-5 h-5" />
             </Button>
-            <Button variant="heroOutline" size="xl">
-              See What's Included
-            </Button>
           </div>
 
           {/* Trust note */}
