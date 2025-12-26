@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Shield } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const CTA = () => {
   return (
@@ -30,9 +31,11 @@ const CTA = () => {
             The fee is credited if you proceed to design, DA, or build with us.
           </p>
 
-          <Button variant="hero" size="xl" className="mb-6">
-            Request Your Site Assessment
-            <ArrowRight className="w-5 h-5" />
+          <Button variant="hero" size="xl" className="mb-6" asChild>
+            <Link to="/request-assessment">
+              Request Your Site Assessment
+              <ArrowRight className="w-5 h-5" />
+            </Link>
           </Button>
 
           <p className="text-sm text-primary-foreground/50 font-body">

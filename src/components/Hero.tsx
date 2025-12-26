@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Shield, CheckCircle } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const Hero = () => {
   return (
@@ -44,9 +45,11 @@ const Hero = () => {
 
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row gap-4 opacity-0 animate-fade-up animation-delay-400">
-            <Button variant="hero" size="xl">
-              Get Your Site Feasibility Pack
-              <ArrowRight className="w-5 h-5" />
+            <Button variant="hero" size="xl" asChild>
+              <Link to="/request-assessment">
+                Get Your Site Feasibility Pack
+                <ArrowRight className="w-5 h-5" />
+              </Link>
             </Button>
           </div>
 
