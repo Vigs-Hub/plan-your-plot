@@ -32,7 +32,7 @@ const WhatYouGet = () => {
     <section className="section-padding bg-card">
       <div className="container-narrow">
         <div className="text-center mb-16">
-          <span className="text-sm font-medium text-accent uppercase tracking-wider mb-4 block">
+          <span className="text-sm font-medium text-primary uppercase tracking-wider mb-4 block">
             What You Walk Away With
           </span>
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-display text-foreground">
@@ -44,10 +44,10 @@ const WhatYouGet = () => {
           {outcomes.map((outcome, index) => (
             <div
               key={index}
-              className="group flex items-start gap-5 p-8 bg-background rounded-xl border-2 border-border shadow-card hover:shadow-soft transition-all duration-300 hover:border-accent"
+              className="group flex items-start gap-5 p-8 bg-background rounded-xl border-2 border-border shadow-card hover:shadow-soft transition-all duration-300 hover:border-primary"
             >
-              <div className="w-12 h-12 rounded-full bg-accent/10 flex items-center justify-center flex-shrink-0 group-hover:bg-accent/20 transition-colors">
-                <Check className="w-6 h-6 text-accent" />
+              <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0 group-hover:bg-primary/20 transition-colors">
+                <Check className="w-6 h-6 text-primary" />
               </div>
               <div>
                 <h3 className="font-display text-xl text-foreground mb-2">

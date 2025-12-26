@@ -13,7 +13,7 @@ const WhoIsThisFor = () => {
     <section className="section-padding bg-card">
       <div className="container-wide">
         <div className="text-center mb-16">
-          <span className="text-sm font-medium text-accent uppercase tracking-wider mb-4 block">
+          <span className="text-sm font-medium text-primary uppercase tracking-wider mb-4 block">
             Who This Is For
           </span>
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-display text-foreground">
@@ -28,8 +28,8 @@ const WhoIsThisFor = () => {
               className="group p-6 bg-background rounded-xl border border-border/50 shadow-card hover:shadow-soft transition-all duration-300 hover:-translate-y-1"
               style={{ animationDelay: `${index * 100}ms` }}
             >
-              <div className="w-12 h-12 rounded-lg bg-accent/10 flex items-center justify-center mb-4 group-hover:bg-accent/20 transition-colors">
-                <audience.icon className="w-6 h-6 text-accent" />
+              <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary/20 transition-colors">
+                <audience.icon className="w-6 h-6 text-primary" />
               </div>
               <h3 className="font-display text-lg text-foreground mb-2">{audience.label}</h3>
               <p className="text-sm text-muted-foreground font-body">{audience.description}</p>
