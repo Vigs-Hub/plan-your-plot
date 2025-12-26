@@ -3,27 +3,27 @@ import { Check, ArrowRight } from "lucide-react";
 const outcomes = [
   {
     title: "Clear Build Potential",
-    description: "Understand exactly what's possible on your site",
+    description: "Know the realistic yield, height limits, and design options your site can support—based on actual planning controls, not assumptions or guesswork.",
   },
   {
     title: "Known Constraints",
-    description: "Every limitation documented and explained",
+    description: "Every overlay, setback, easement, and heritage consideration mapped and explained so there are no surprises during design or approval.",
   },
   {
     title: "Known Risks",
-    description: "Potential issues identified before they cost you",
+    description: "Geotechnical issues, service clashes, flood zones, and buildability concerns identified upfront—before they become expensive problems.",
   },
   {
     title: "Your Next Steps",
-    description: "A clear path forward, whatever you decide",
+    description: "A practical roadmap tailored to your goals, whether you proceed to design, seek DA approval, or decide to hold off.",
   },
   {
     title: "Clarity on Costs",
-    description: "Real numbers to plan your budget with confidence",
+    description: "Understand the true cost drivers of your site including servicing, earthworks, and structural requirements—so your budget reflects reality.",
   },
   {
     title: "Faster Approvals",
-    description: "Avoid delays with council-ready documentation",
+    description: "Enter the DA process with professionally prepared reports and surveys that councils expect, reducing back-and-forth and approval delays.",
   },
 ];
 
