@@ -44,7 +44,7 @@ const WhatYouGet = () => {
           {outcomes.map((outcome, index) => (
             <div
               key={index}
-              className="group flex items-start gap-5 p-8 bg-background rounded-xl border border-border/50 shadow-card hover:shadow-soft transition-all duration-300 hover:border-accent/30"
+              className="group flex items-start gap-5 p-8 bg-background rounded-xl border-2 border-border shadow-card hover:shadow-soft transition-all duration-300 hover:border-accent"
             >
               <div className="w-12 h-12 rounded-full bg-accent/10 flex items-center justify-center flex-shrink-0 group-hover:bg-accent/20 transition-colors">
                 <Check className="w-6 h-6 text-accent" />
