@@ -5,6 +5,7 @@ import WhoIsThisFor from "@/components/WhoIsThisFor";
 import WhatsIncluded from "@/components/WhatsIncluded";
 import WhyThisMatters from "@/components/WhyThisMatters";
 import WhatYouGet from "@/components/WhatYouGet";
+import FAQ from "@/components/FAQ";
 import CTA from "@/components/CTA";
 import Footer from "@/components/Footer";
 
@@ -32,6 +33,7 @@ const Index = () => {
           <WhatsIncluded />
           <WhyThisMatters />
           <WhatYouGet />
+          <FAQ />
           <CTA />
         </main>
         <Footer />
