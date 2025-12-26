@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Shield } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const Header = () => {
   return (
@@ -19,8 +20,8 @@ const Header = () => {
             >
               See What's Included
             </a>
-            <Button variant="cta" size="default">
-              Get Started
+            <Button variant="cta" size="default" asChild>
+              <Link to="/request-assessment">Get Started</Link>
             </Button>
           </div>
         </div>
