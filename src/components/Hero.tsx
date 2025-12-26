@@ -18,14 +18,14 @@ const Hero = () => {
       <div className="container-wide section-padding relative z-10">
         <div className="max-w-4xl">
           {/* Badge */}
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 border border-accent/20 mb-8 opacity-0 animate-fade-up">
-            <Shield className="w-4 h-4 text-accent" />
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/20 mb-8 opacity-0 animate-fade-up">
+            <Shield className="w-4 h-4 text-primary" />
             <span className="text-sm font-medium text-foreground/80">Protection-First Approach</span>
           </div>
 
           {/* Headline */}
           <h1 className="text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-display leading-[1.1] tracking-tight text-foreground mb-6 opacity-0 animate-fade-up animation-delay-100">
-            What Can You <span className="italic text-accent">Actually</span> Build on Your Site?
+            What Can You <span className="italic text-primary">Actually</span> Build on Your Site?
           </h1>
 
           {/* Subheadline */}
@@ -37,7 +37,7 @@ const Hero = () => {
           <div className="flex flex-wrap gap-4 mb-10 opacity-0 animate-fade-up animation-delay-300">
             {["Clear build potential", "Known constraints", "Known risks", "Your next steps"].map((item) => (
               <div key={item} className="flex items-center gap-2 text-sm text-foreground/70">
-                <CheckCircle className="w-4 h-4 text-accent" />
+                <CheckCircle className="w-4 h-4 text-primary" />
                 <span>{item}</span>
               </div>
             ))}

@@ -9,7 +9,7 @@ const Header = () => {
         <div className="flex items-center justify-between h-16 md:h-20">
           {/* Logo */}
           <a href="/" className="flex items-center gap-2">
-            <Shield className="w-6 h-6 text-accent" />
+            <Shield className="w-6 h-6 text-primary" />
             <span className="font-display text-xl text-foreground">SiteCertainty</span>
           </a>
           {/* Navigation */}

@@ -25,7 +25,7 @@ const WhyThisMatters = () => {
       <div className="container-wide">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           <div>
-            <span className="text-sm font-medium text-accent uppercase tracking-wider mb-4 block">
+            <span className="text-sm font-medium text-primary uppercase tracking-wider mb-4 block">
               Why This Matters
             </span>
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-display text-foreground mb-6">

@@ -56,12 +56,12 @@ const FAQ = () => {
             <AccordionItem
               key={index}
               value={`item-${index}`}
-              className="border-border/50 bg-background/50 px-6 mb-3 rounded-lg"
+              className="border-border bg-background px-6 mb-3 rounded-lg shadow-sm"
             >
-              <AccordionTrigger className="text-left text-foreground hover:no-underline hover:text-primary py-5">
+              <AccordionTrigger className="text-left text-foreground hover:no-underline hover:text-foreground/80 py-5 font-medium">
                 {faq.question}
               </AccordionTrigger>
-              <AccordionContent className="text-muted-foreground pb-5">
+              <AccordionContent className="text-foreground/70 pb-5">
                 {faq.answer}
               </AccordionContent>
             </AccordionItem>
