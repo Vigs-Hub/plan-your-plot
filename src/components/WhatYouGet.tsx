@@ -14,7 +14,7 @@ const outcomes = [
     description: "Potential issues identified before they cost you",
   },
   {
-    title: "Known Next Steps",
+    title: "Your Next Steps",
     description: "A clear path forward, whatever you decide",
   },
 ];

@@ -34,7 +34,7 @@ const Hero = () => {
 
           {/* Value props */}
           <div className="flex flex-wrap gap-4 mb-10 opacity-0 animate-fade-up animation-delay-300">
-            {["Clear build potential", "Known constraints", "Known risks", "Known next steps"].map((item) => (
+            {["Clear build potential", "Known constraints", "Known risks", "Your next steps"].map((item) => (
               <div key={item} className="flex items-center gap-2 text-sm text-foreground/70">
                 <CheckCircle className="w-4 h-4 text-accent" />
                 <span>{item}</span>
