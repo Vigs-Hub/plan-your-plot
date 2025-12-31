@@ -33,8 +33,8 @@ const Index = () => {
           <WhatsIncluded />
           <WhyThisMatters />
           <WhatYouGet />
-          <FAQ />
           <CTA />
+          <FAQ />
         </main>
         <Footer />
       </div>
