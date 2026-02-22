@@ -11,7 +11,7 @@ const Footer = () => {
           </div>
 
           <p className="text-sm text-muted-foreground font-body text-center md:text-right">
-            © 2025 Vision Unlimited IP All Rights Reserved.
+            © 2026 Vigs IP Pty Ltd All Rights Reserved.
           </p>
         </div>
       </div>
