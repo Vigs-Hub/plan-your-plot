@@ -42,7 +42,7 @@ const WhatsIncluded = () => {
           <span className="text-sm font-medium text-primary uppercase tracking-wider mb-4 block">
             What's Included
           </span>
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-display text-background">
+          <h2 className="text-6xl md:text-7xl lg:text-8xl font-display text-background">
             Protection-First Approach
           </h2>
           <p className="mt-4 text-lg text-background/70 max-w-2xl mx-auto font-body">
