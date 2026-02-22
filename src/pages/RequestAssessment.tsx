@@ -88,7 +88,7 @@ const RequestAssessment = () => {
   return (
     <>
       <Helmet>
-        <title>Request Site Assessment | SiteCertainty</title>
+        <title>Request Site Assessment | Building Clarity Pack</title>
         <meta name="description" content="Request your Site Feasibility & Protection Pack. Get clarity on what you can build before spending thousands on architects." />
       </Helmet>
 
@@ -103,7 +103,7 @@ const RequestAssessment = () => {
               </Link>
               <div className="flex items-center gap-2">
                 <Shield className="w-6 h-6 text-accent" />
-                <span className="font-display text-xl text-foreground">SiteCertainty</span>
+                <span className="font-display text-xl text-foreground">Building Clarity Pack</span>
               </div>
             </div>
           </div>

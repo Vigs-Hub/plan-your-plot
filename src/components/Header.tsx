@@ -10,7 +10,7 @@ const Header = () => {
           {/* Logo */}
           <a href="/" className="flex items-center gap-2">
             <Shield className="w-6 h-6 text-primary" />
-            <span className="font-display text-xl text-foreground">SiteCertainty</span>
+            <span className="font-display text-xl text-foreground">Building Clarity Pack</span>
           </a>
           {/* Navigation */}
           <div className="flex items-center gap-6">

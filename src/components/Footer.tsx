@@ -7,7 +7,7 @@ const Footer = () => {
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="flex items-center gap-2">
             <Shield className="w-5 h-5 text-primary" />
-            <span className="font-display text-lg text-foreground">SiteCertainty</span>
+            <span className="font-display text-lg text-foreground">Building Clarity Pack</span>
           </div>
 
           <p className="text-sm text-muted-foreground font-body text-center md:text-right">
