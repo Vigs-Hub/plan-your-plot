@@ -13,7 +13,7 @@ const Index = () => {
   return (
     <>
       <Helmet>
-        <title>Site Feasibility & Protection Reports | SiteCertainty</title>
+        <title>Site Feasibility & Protection Reports | Building Clarity Pack</title>
         <meta
           name="description"
           content="Get pre-design certainty before spending on architects. Comprehensive site feasibility reports including town planning, geotechnical surveys, and infrastructure assessment."
