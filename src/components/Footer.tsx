@@ -1,4 +1,5 @@
 import { Shield } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const Footer = () => {
   return (
@@ -8,6 +9,16 @@ const Footer = () => {
           <div className="flex items-center gap-2">
             <Shield className="w-5 h-5 text-primary" />
             <span className="font-display text-lg text-foreground">Building Clarity Pack</span>
+          </div>
+
+          <div className="flex items-center gap-4 font-body text-sm">
+            <Link to="/terms-of-service" className="text-muted-foreground hover:text-primary transition-colors">
+              Terms of Service
+            </Link>
+            <span className="text-border">|</span>
+            <Link to="/privacy-policy" className="text-muted-foreground hover:text-primary transition-colors">
+              Privacy Policy
+            </Link>
           </div>
 
           <p className="text-sm text-muted-foreground font-body text-center md:text-right">
