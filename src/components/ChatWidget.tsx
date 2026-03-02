@@ -43,7 +43,7 @@ const ChatWidget = () => {
         <div className="p-4 space-y-3" style={{ background: "hsl(var(--foreground))" }}>
           <a
             href="/request-assessment"
-            className="flex items-center gap-3 w-full px-4 py-3 rounded-full border border-primary/30 text-primary-foreground font-body text-sm font-medium hover:border-primary hover:bg-primary/10 transition-all duration-200 group"
+            className="flex items-center justify-center gap-3 w-full px-4 py-3 rounded-full border border-primary/30 text-primary-foreground font-body text-sm font-medium hover:border-primary hover:bg-primary/10 transition-all duration-200 group"
           >
             <Calendar className="w-4 h-4 text-primary group-hover:scale-110 transition-transform" />
             Book Your Appointment
@@ -51,7 +51,7 @@ const ChatWidget = () => {
 
           <a
             href="mailto:info@vigsprojmgt.com.au"
-            className="flex items-center gap-3 w-full px-4 py-3 rounded-full border border-primary/30 text-primary-foreground font-body text-sm font-medium hover:border-primary hover:bg-primary/10 transition-all duration-200 group"
+            className="flex items-center justify-center gap-3 w-full px-4 py-3 rounded-full border border-primary/30 text-primary-foreground font-body text-sm font-medium hover:border-primary hover:bg-primary/10 transition-all duration-200 group"
           >
             <MessageCircle className="w-4 h-4 text-primary group-hover:scale-110 transition-transform" />
             Talk with Sales
