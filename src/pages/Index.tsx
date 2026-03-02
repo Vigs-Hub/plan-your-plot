@@ -1,5 +1,4 @@
 import { Helmet } from "react-helmet-async";
-import ChatWidget from "@/components/ChatWidget";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import WhoIsThisFor from "@/components/WhoIsThisFor";
@@ -38,7 +37,6 @@ const Index = () => {
           <FAQ />
         </main>
         <Footer />
-        <ChatWidget />
       </div>
     </>
   );
