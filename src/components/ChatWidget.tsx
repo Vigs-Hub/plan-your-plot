@@ -77,14 +77,14 @@ const ChatWidget = () => {
       {/* Floating Button */}
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className="w-14 h-14 rounded-full shadow-lg flex items-center justify-center transition-all duration-300 hover:scale-110 active:scale-95"
-        style={{ background: "hsl(var(--foreground))" }}
+        className="w-16 h-16 rounded-full shadow-2xl flex items-center justify-center transition-all duration-300 hover:scale-110 active:scale-95"
+        style={{ background: "hsl(var(--primary))" }}
         aria-label="Open chat"
       >
         {isOpen ? (
-          <X className="w-5 h-5 text-primary" />
+          <X className="w-6 h-6 text-primary-foreground" />
         ) : (
-          <Shield className="w-6 h-6 text-primary" />
+          <Shield className="w-7 h-7 text-primary-foreground" />
         )}
       </button>
     </div>
