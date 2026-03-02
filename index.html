@@ -16,6 +16,30 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@BuildingClarityPack" />
     <meta name="twitter:image" content="/favicon.png" />
+  <style>
+    /* Hide GHL chat widget button until triggered by our CTA */
+    #chat-widget-container,
+    [data-widget-id="69a5a58de7bf961dfc3aa315"],
+    .lc-launcher,
+    .lc-chat-launcher,
+    iframe[src*="leadconnectorhq"],
+    div[class*="chat-widget"] {
+      display: none !important;
+      visibility: hidden !important;
+      opacity: 0 !important;
+    }
+    /* Only show when our custom class is added */
+    body.ghl-widget-active #chat-widget-container,
+    body.ghl-widget-active [data-widget-id="69a5a58de7bf961dfc3aa315"],
+    body.ghl-widget-active .lc-launcher,
+    body.ghl-widget-active .lc-chat-launcher,
+    body.ghl-widget-active iframe[src*="leadconnectorhq"],
+    body.ghl-widget-active div[class*="chat-widget"] {
+      display: block !important;
+      visibility: visible !important;
+      opacity: 1 !important;
+    }
+  </style>
   </head>
 
   <body>
