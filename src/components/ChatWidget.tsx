@@ -1,6 +1,12 @@
 import { useState } from "react";
 import { Shield, X, Phone, Calendar, MessageCircle } from "lucide-react";
 
+declare global {
+  interface Window {
+    LeadConnector?: { open: () => void };
+  }
+}
+
 const ChatWidget = () => {
   const [isOpen, setIsOpen] = useState(true);
 
@@ -49,20 +55,30 @@ const ChatWidget = () => {
             Book Your Appointment
           </a>
 
-          <a
-            href="mailto:info@vigsprojmgt.com.au"
+          <button
+            onClick={() => {
+              // Trigger LeadConnector chat widget
+              const btn = document.querySelector<HTMLElement>('[data-widget-id="69a5a58de7bf961dfc3aa315"] button, #chat-widget-button, .lc-chat-button');
+              if (btn) {
+                btn.click();
+              } else {
+                // Fallback: dispatch a custom event some widgets listen to
+                window.dispatchEvent(new CustomEvent('open-chat-widget'));
+              }
+            }}
             className="flex items-center justify-center gap-3 w-full px-4 py-3 rounded-full border border-primary/30 text-primary-foreground font-body text-sm font-medium hover:border-primary hover:bg-primary/10 transition-all duration-200 group"
           >
             <MessageCircle className="w-4 h-4 text-primary group-hover:scale-110 transition-transform" />
             Talk with Sales
-          </a>
+          </button>
 
           <p className="text-center text-xs font-body" style={{ color: "hsl(var(--primary-foreground) / 0.5)" }}>
             Need a free quote? We respond online!
           </p>
 
           <a
-            href="tel:+61000000000"
+            href="tel:+61400000000"
+            onClick={(e) => { e.preventDefault(); window.location.href = "tel:+61400000000"; }}
             className="flex items-center justify-center gap-2 w-full px-4 py-3 rounded-full font-body text-sm font-semibold transition-all duration-200 hover:opacity-90"
             style={{ background: "hsl(var(--primary))", color: "hsl(var(--primary-foreground))" }}
           >
