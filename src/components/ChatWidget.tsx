@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Shield, X, Phone, Calendar, MessageCircle } from "lucide-react";
+import { Shield, X, Phone, Calendar, MessageCircle, ArrowLeft } from "lucide-react";
 
 declare global {
   interface Window {
@@ -9,13 +9,54 @@ declare global {
 
 const ChatWidget = () => {
   const [isOpen, setIsOpen] = useState(true);
+  const [salesMode, setSalesMode] = useState(false);
+
+  const handleTalkWithSales = () => {
+    // Hide our widget and show GHL widget
+    setSalesMode(true);
+    // Trigger LeadConnector chat widget open
+    setTimeout(() => {
+      const btn = document.querySelector<HTMLElement>(
+        '[data-widget-id="69a5a58de7bf961dfc3aa315"] button, #chat-widget-button, .lc-chat-button, [id*="lead-connector"] button'
+      );
+      if (btn) btn.click();
+    }, 100);
+  };
+
+  const handleBackToMenu = () => {
+    setSalesMode(false);
+    setIsOpen(true);
+    // Try to close GHL widget if possible
+    const closeBtn = document.querySelector<HTMLElement>(
+      '[data-widget-id="69a5a58de7bf961dfc3aa315"] [aria-label*="close"], .lc-close-button'
+    );
+    if (closeBtn) closeBtn.click();
+  };
+
+  // Sales mode: show only the "back to menu" button near the GHL widget
+  if (salesMode) {
+    return (
+      <div className="fixed bottom-24 right-6 z-50">
+        <button
+          onClick={handleBackToMenu}
+          className="flex items-center gap-2 px-4 py-2.5 rounded-full shadow-lg font-body text-sm font-medium transition-all duration-200 hover:scale-105 active:scale-95"
+          style={{ background: "hsl(var(--foreground))", color: "hsl(var(--primary-foreground))" }}
+        >
+          <ArrowLeft className="w-4 h-4 text-primary" />
+          Back to menu
+        </button>
+      </div>
+    );
+  }
 
   if (!isOpen) return null;
 
   return (
     <div className="fixed bottom-6 right-6 z-50">
-      <div className="w-80 rounded-2xl shadow-2xl overflow-hidden border border-border animate-scale-in"
-        style={{ background: "hsl(var(--foreground))" }}>
+      <div
+        className="w-80 rounded-2xl shadow-2xl overflow-hidden border border-border animate-scale-in"
+        style={{ background: "hsl(var(--foreground))" }}
+      >
         {/* Header */}
         <div className="relative p-5 pb-4" style={{ background: "hsl(var(--foreground))" }}>
           <button
@@ -29,8 +70,10 @@ const ChatWidget = () => {
 
           {/* Logo circle */}
           <div className="flex justify-center mb-3">
-            <div className="w-14 h-14 rounded-full border-2 border-primary flex items-center justify-center"
-              style={{ background: "hsl(var(--foreground) / 0.4)" }}>
+            <div
+              className="w-14 h-14 rounded-full border-2 border-primary flex items-center justify-center"
+              style={{ background: "hsl(var(--foreground) / 0.4)" }}
+            >
               <Shield className="w-7 h-7 text-primary" />
             </div>
           </div>
@@ -56,16 +99,7 @@ const ChatWidget = () => {
           </a>
 
           <button
-            onClick={() => {
-              // Trigger LeadConnector chat widget
-              const btn = document.querySelector<HTMLElement>('[data-widget-id="69a5a58de7bf961dfc3aa315"] button, #chat-widget-button, .lc-chat-button');
-              if (btn) {
-                btn.click();
-              } else {
-                // Fallback: dispatch a custom event some widgets listen to
-                window.dispatchEvent(new CustomEvent('open-chat-widget'));
-              }
-            }}
+            onClick={handleTalkWithSales}
             className="flex items-center justify-center gap-3 w-full px-4 py-3 rounded-full border border-primary/30 text-primary-foreground font-body text-sm font-medium hover:border-primary hover:bg-primary/10 transition-all duration-200 group"
           >
             <MessageCircle className="w-4 h-4 text-primary group-hover:scale-110 transition-transform" />
@@ -78,7 +112,6 @@ const ChatWidget = () => {
 
           <a
             href="tel:+61400000000"
-            onClick={(e) => { e.preventDefault(); window.location.href = "tel:+61400000000"; }}
             className="flex items-center justify-center gap-2 w-full px-4 py-3 rounded-full font-body text-sm font-semibold transition-all duration-200 hover:opacity-90"
             style={{ background: "hsl(var(--primary))", color: "hsl(var(--primary-foreground))" }}
           >
