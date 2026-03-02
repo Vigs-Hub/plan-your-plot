@@ -12,21 +12,23 @@ const ChatWidget = () => {
   const [salesMode, setSalesMode] = useState(false);
 
   const handleTalkWithSales = () => {
-    // Hide our widget and show GHL widget
     setSalesMode(true);
-    // Trigger LeadConnector chat widget open
+    // Reveal the GHL widget by adding class to body
+    document.body.classList.add("ghl-widget-active");
+    // Trigger the GHL widget to open
     setTimeout(() => {
       const btn = document.querySelector<HTMLElement>(
-        '[data-widget-id="69a5a58de7bf961dfc3aa315"] button, #chat-widget-button, .lc-chat-button, [id*="lead-connector"] button'
+        '[data-widget-id="69a5a58de7bf961dfc3aa315"] button, #chat-widget-button, .lc-chat-button, .lc-launcher button, [id*="lead-connector"] button'
       );
       if (btn) btn.click();
-    }, 100);
+    }, 150);
   };
 
   const handleBackToMenu = () => {
     setSalesMode(false);
     setIsOpen(true);
-    // Try to close GHL widget if possible
+    // Hide the GHL widget again
+    document.body.classList.remove("ghl-widget-active");
     const closeBtn = document.querySelector<HTMLElement>(
       '[data-widget-id="69a5a58de7bf961dfc3aa315"] [aria-label*="close"], .lc-close-button'
     );
