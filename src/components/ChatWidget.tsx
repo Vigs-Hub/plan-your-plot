@@ -15,13 +15,14 @@ const ChatWidget = () => {
     setSalesMode(true);
     // Reveal the GHL widget by adding class to body
     document.body.classList.add("ghl-widget-active");
-    // Trigger the GHL widget to open
+    // Click the chat-widget launcher button inside shadow DOM
     setTimeout(() => {
-      const btn = document.querySelector<HTMLElement>(
-        '[data-widget-id="69a5a58de7bf961dfc3aa315"] button, #chat-widget-button, .lc-chat-button, .lc-launcher button, [id*="lead-connector"] button'
-      );
-      if (btn) btn.click();
-    }, 150);
+      const chatWidget = document.querySelector("chat-widget");
+      if (chatWidget?.shadowRoot) {
+        const btn = chatWidget.shadowRoot.querySelector<HTMLElement>("button");
+        if (btn) btn.click();
+      }
+    }, 200);
   };
 
   const handleBackToMenu = () => {
