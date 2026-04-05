@@ -21,9 +21,10 @@ const Footer = () => {
             </Link>
           </div>
 
-          <p className="text-sm text-muted-foreground font-body text-center md:text-right">
-            © 2026 Vigs IP Pty Ltd All Rights Reserved.
-          </p>
+          <div className="text-sm text-muted-foreground font-body text-center md:text-right space-y-1">
+            <p>© 2026 Vigs IP Pty Ltd All Rights Reserved.</p>
+            <p>Marketed by <a href="https://www.digitalgracemarketing.com.au" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">www.digitalgracemarketing.com.au</a></p>
+          </div>
         </div>
       </div>
     </footer>
