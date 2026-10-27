@@ -94,7 +94,7 @@ const ChatWidget = () => {
         {/* CTAs */}
         <div className="p-3 space-y-2" style={{ background: "hsl(var(--foreground))" }}>
           <a
-            href="https://go.vigsprojectmanagement.com.au/widget/bookings/riley-baird-personal-calendar-vvi5rrfo09906u4brvgte"
+            href="https://go.vigsprojectmanagement.com.au/widget/bookings/bulidingclartiypack"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center justify-center gap-2 w-full px-3 py-2 rounded-full border border-primary/30 text-primary-foreground font-body text-xs font-medium hover:border-primary hover:bg-primary/10 transition-all duration-200 group"
