@@ -1,5 +1,7 @@
 import { useState } from "react";
-import { Shield, X, Phone, Calendar, MessageCircle, ArrowLeft } from "lucide-react";
+import { Shield, X, Phone, Mail, MessageCircle, ArrowLeft } from "lucide-react";
+import { Link } from "react-router-dom";
+import { Button } from "@/components/ui/button";
 
 declare global {
   interface Window {
@@ -93,15 +95,16 @@ const ChatWidget = () => {
 
         {/* CTAs */}
         <div className="p-3 space-y-2" style={{ background: "hsl(var(--foreground))" }}>
-          <a
-            href="https://go.vigsprojectmanagement.com.au/widget/bookings/bulidingclartiypack"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center justify-center gap-2 w-full px-3 py-2 rounded-full border border-primary/30 text-primary-foreground font-body text-xs font-medium hover:border-primary hover:bg-primary/10 transition-all duration-200 group"
+          <Button
+            variant="ghost"
+            asChild
+            className="h-auto w-full px-3 py-2 rounded-full border border-primary/30 text-primary-foreground font-body text-xs font-medium hover:border-primary hover:bg-primary/10 hover:text-primary-foreground transition-all duration-200 group"
           >
-            <Calendar className="w-3.5 h-3.5 text-primary group-hover:scale-110 transition-transform" />
-            Book Your Appointment
-          </a>
+            <Link to="/request-assessment">
+              <Mail className="text-primary group-hover:scale-110 transition-transform" />
+              Enquire Now
+            </Link>
+          </Button>
 
           <button
             onClick={handleTalkWithSales}
