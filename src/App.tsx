@@ -10,16 +10,15 @@ import RequestAssessment from "./pages/RequestAssessment";
 import TermsOfService from "./pages/TermsOfService";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import ChatWidget from "./components/ChatWidget";
+import ClientOnly from "./components/ClientOnly";
 
 const queryClient = new QueryClient();
 
-const App = () => (
-  <HelmetProvider>
+export const AppRoutes = () => (
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
         <Toaster />
         <Sonner />
-        <BrowserRouter>
           <Routes>
             <Route path="/" element={<Index />} />
             <Route path="/request-assessment" element={<RequestAssessment />} />
@@ -28,10 +27,16 @@ const App = () => (
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />
           </Routes>
-          <ChatWidget />
-        </BrowserRouter>
+          <ClientOnly><ChatWidget /></ClientOnly>
       </TooltipProvider>
     </QueryClientProvider>
+);
+
+const App = () => (
+  <HelmetProvider>
+    <BrowserRouter>
+      <AppRoutes />
+    </BrowserRouter>
   </HelmetProvider>
 );
 

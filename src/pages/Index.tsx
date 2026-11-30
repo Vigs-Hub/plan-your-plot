@@ -1,4 +1,5 @@
 import { Helmet } from "react-helmet-async";
+import { pageMetadata, pageSchema } from "@/lib/seo";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import WhoIsThisFor from "@/components/WhoIsThisFor";
@@ -10,19 +11,23 @@ import CTA from "@/components/CTA";
 import Footer from "@/components/Footer";
 
 const Index = () => {
+  const page = pageMetadata["/"];
   return (
     <>
       <Helmet>
-        <title>Site Feasibility & Protection Reports | Building Clarity Pack</title>
-        <meta
-          name="description"
-          content="Get pre-design certainty before spending on architects. Comprehensive site feasibility reports including town planning, geotechnical surveys, and infrastructure assessment."
-        />
+        <title>{page.title}</title>
+        <meta name="description" content={page.description} />
+        <link rel="canonical" href={page.url} />
+        <meta property="og:title" content={page.title} />
+        <meta property="og:description" content={page.description} />
+        <meta property="og:url" content={page.url} />
+        <meta name="twitter:title" content={page.title} />
+        <meta name="twitter:description" content={page.description} />
+        <script type="application/ld+json">{JSON.stringify(pageSchema(page))}</script>
         <meta
           name="keywords"
           content="site feasibility, town planning, geotechnical report, property development, building assessment, site constraints"
         />
-        <link rel="canonical" href="https://sitecertainty.com" />
       </Helmet>
 
       <div className="min-h-screen bg-background">

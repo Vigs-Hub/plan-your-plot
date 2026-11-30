@@ -1,13 +1,22 @@
 import { Helmet } from "react-helmet-async";
+import { pageMetadata, pageSchema } from "@/lib/seo";
 import { ArrowLeft, Shield, CheckCircle } from "lucide-react";
 import { Link } from "react-router-dom";
 
 const RequestAssessment = () => {
+  const page = pageMetadata["/request-assessment"];
   return (
     <>
       <Helmet>
-        <title>Request Site Assessment | Building Clarity Pack</title>
-        <meta name="description" content="Request your Site Feasibility & Protection Pack. Get clarity on what you can build before spending thousands on architects." />
+        <title>{page.title}</title>
+        <meta name="description" content={page.description} />
+        <link rel="canonical" href={page.url} />
+        <meta property="og:title" content={page.title} />
+        <meta property="og:description" content={page.description} />
+        <meta property="og:url" content={page.url} />
+        <meta name="twitter:title" content={page.title} />
+        <meta name="twitter:description" content={page.description} />
+        <script type="application/ld+json">{JSON.stringify(pageSchema(page))}</script>
       </Helmet>
 
       <div className="min-h-screen bg-background">

@@ -1,5 +1,13 @@
-import { createRoot } from "react-dom/client";
+import { createRoot, hydrateRoot } from "react-dom/client";
 import App from "./App.tsx";
 import "./index.css";
 
-createRoot(document.getElementById("root")!).render(<App />);
+const root = document.getElementById("root");
+if (root) {
+  if (root.dataset.prerenderedRoute === window.location.pathname) {
+    hydrateRoot(root, <App />);
+  } else {
+    root.replaceChildren();
+    createRoot(root).render(<App />);
+  }
+}
