@@ -1,5 +1,12 @@
 # Booking-to-enquiry update
 
+## Business details, IndexNow and keyword changes (unpublished)
+
+- [x] Apply only the eleven requested contact, key-file, metadata and FAQ changes.
+- [x] Add and run regression tests for the requested rules and full pre-render entry output; verify desktop/mobile FAQ behavior.
+- [x] Confirm latest automatic check reports build OK and all three server-rendered pages have zero development attributes; leave unpublished.
+- [ ] Inspect generated production dist — automatic checks do not expose dist locally and manual project builds are prohibited; the artifact-only regression test remains skipped.
+
 - [x] Audit all public pages, shared controls, scripts and links for appointment booking.
 - [x] Replace the global appointment CTA with an enquiry link to the existing form.
 - [x] Verify all public pages and enquiry links on desktop and mobile, including third-party widgets.

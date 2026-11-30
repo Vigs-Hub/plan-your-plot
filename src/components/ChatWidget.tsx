@@ -119,7 +119,7 @@ const ChatWidget = () => {
           </p>
 
           <a
-            href="tel:+61450509215"
+            href="tel:+61489901297"
             className="flex items-center justify-center gap-2 w-full px-3 py-2 rounded-full font-body text-xs font-semibold transition-all duration-200 hover:opacity-90"
             style={{ background: "hsl(var(--primary))", color: "hsl(var(--primary-foreground))" }}
           >

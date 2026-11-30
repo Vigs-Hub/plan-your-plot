@@ -17,7 +17,7 @@ const WhoIsThisFor = () => {
             Who This Is For
           </span>
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-display text-foreground">
-            Pre-Design Certainty for <span className="italic">Everyone</span>
+            Property Development Feasibility for <span className="italic">Everyone</span>
           </h2>
         </div>
 

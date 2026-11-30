@@ -6,7 +6,7 @@ import WhoIsThisFor from "@/components/WhoIsThisFor";
 import WhatsIncluded from "@/components/WhatsIncluded";
 import WhyThisMatters from "@/components/WhyThisMatters";
 import WhatYouGet from "@/components/WhatYouGet";
-import FAQ from "@/components/FAQ";
+import FAQ, { faqs } from "@/components/FAQ";
 import CTA from "@/components/CTA";
 import Footer from "@/components/Footer";
 
@@ -23,7 +23,7 @@ const Index = () => {
         <meta property="og:url" content={page.url} />
         <meta name="twitter:title" content={page.title} />
         <meta name="twitter:description" content={page.description} />
-        <script type="application/ld+json">{JSON.stringify(pageSchema(page))}</script>
+        <script type="application/ld+json">{JSON.stringify(pageSchema(page, faqs))}</script>
         <meta
           name="keywords"
           content="site feasibility, town planning, geotechnical report, property development, building assessment, site constraints"

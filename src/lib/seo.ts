@@ -3,13 +3,13 @@ export const siteUrl = "https://www.buildingclaritypack.com.au";
 export const pageMetadata = {
   "/": {
     "url": "https://www.buildingclaritypack.com.au/",
-    "title": "Site Feasibility & Protection Pack | Building Clarity Pack",
+    "title": "Property Development Feasibility Report | Building Clarity Pack",
     "description": "Know what you can build before you spend on architects. A site feasibility pack covering planning controls, constraints, geotechnical and services checks."
   },
   "/request-assessment": {
     "url": "https://www.buildingclaritypack.com.au/request-assessment",
-    "title": "Request Site Assessment | Building Clarity Pack",
-    "description": "Request your Site Feasibility & Protection Pack. Our team will be in touch within 24 hours to discuss your site. Flat-fee entry service."
+    "title": "Request a Site Assessment | Building Clarity Pack",
+    "description": "Request a site assessment for your Site Feasibility & Protection Pack. Our team will be in touch within 24 hours to discuss your site. Flat-fee entry service."
   },
   "/privacy-policy": {
     "url": "https://www.buildingclaritypack.com.au/privacy-policy",
@@ -23,7 +23,10 @@ export const pageMetadata = {
   }
 } as const;
 
-export function pageSchema(page: { url: string; title: string; description: string }) {
+export function pageSchema(
+  page: { url: string; title: string; description: string },
+  faqs: readonly { question: string; answer: string }[] = [],
+) {
   return {
     "@context": "https://schema.org",
     "@graph": [
@@ -49,6 +52,14 @@ export function pageSchema(page: { url: string; title: string; description: stri
         isPartOf: { "@id": `${siteUrl}/#website` },
         publisher: { "@id": "https://www.vigsprojectmanagement.com.au/#Organization" },
       },
+      ...(page.url === pageMetadata["/"].url && faqs.length > 0 ? [{
+        "@type": "FAQPage",
+        mainEntity: faqs.map(({ question, answer }) => ({
+          "@type": "Question",
+          name: question,
+          acceptedAnswer: { "@type": "Answer", text: answer },
+        })),
+      }] : []),
     ],
   };
 }

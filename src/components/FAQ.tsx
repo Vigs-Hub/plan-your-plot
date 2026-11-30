@@ -5,7 +5,17 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 
-const faqs = [
+export const faqs = [
+  {
+    question: "What can I build on my land?",
+    answer:
+      "It depends on your site's planning controls, overlays and constraints. Your Site Feasibility & Protection Pack shows the realistic yield, height limits and design options your site can support, based on actual planning controls, not assumptions or guesswork, along with practical architect concept options and what councils will actually support.",
+  },
+  {
+    question: "Can I build a duplex on my land?",
+    answer:
+      "That depends on your site's planning controls, overlays, easements, services and buildability. The pack maps every overlay, setback, easement and heritage consideration, identifies geotechnical issues, service clashes and flood zones, and gives you yield ranges (not fantasy numbers) and what councils will actually support, so you know before you spend on design.",
+  },
   {
     question: "What exactly is included in a Site Feasibility Pack?",
     answer:
@@ -61,12 +71,16 @@ const FAQ = () => {
               <AccordionTrigger className="text-left text-foreground hover:no-underline hover:text-foreground/80 py-5 font-medium">
                 {faq.question}
               </AccordionTrigger>
-              <AccordionContent className="text-foreground/70 pb-5">
+              <AccordionContent forceMount className="text-foreground/70 pb-5 [[data-state=closed]_&]:hidden">
                 {faq.answer}
               </AccordionContent>
             </AccordionItem>
           ))}
         </Accordion>
+        <p>
+          Thinking of subdividing your property? Visit {" "}
+          <a href="https://www.subdivisionhelp.com.au/" className="text-primary hover:underline">subdivisionhelp.com.au</a>
+        </p>
       </div>
     </section>
   );

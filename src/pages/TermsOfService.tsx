@@ -29,7 +29,7 @@ const TermsOfService = () => {
 
           <div className="prose prose-lg max-w-none font-body text-foreground/85 space-y-6">
             <h2 className="text-2xl font-display text-foreground mt-10">1. Agreement to Terms</h2>
-            <p>By accessing or using the Building Clarity Pack services provided by Vigs Project Management (ABN to be confirmed) ("we", "us", "our"), you agree to be bound by these Terms of Service. If you do not agree, do not use our services.</p>
+            <p>By accessing or using the Building Clarity Pack services provided by Vigs Project Management ("we", "us", "our"), you agree to be bound by these Terms of Service. If you do not agree, do not use our services.</p>
 
             <h2 className="text-2xl font-display text-foreground mt-10">2. Services</h2>
             <p>We provide site feasibility assessments, building protection reports, and related project management consulting services ("Services"). All deliverables are provided for informational and planning purposes and do not constitute legal, engineering, or financial advice.</p>
@@ -63,7 +63,7 @@ const TermsOfService = () => {
 
             <h2 className="text-2xl font-display text-foreground mt-10">12. Contact</h2>
             <p>For questions about these Terms, contact us at:</p>
-            <p>Vigs Project Management<br />Email: info@vigspm.com.au</p>
+            <p>Vigs Project Management<br />Email: office@vigsprojectmanagement.com.au</p>
           </div>
         </div>
       </div>

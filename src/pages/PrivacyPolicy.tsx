@@ -29,7 +29,7 @@ const PrivacyPolicy = () => {
 
           <div className="prose prose-lg max-w-none font-body text-foreground/85 space-y-6">
             <h2 className="text-2xl font-display text-foreground mt-10">1. Introduction</h2>
-            <p>Vigs Project Management (ABN to be confirmed) ("we", "us", "our") is committed to protecting your personal information in accordance with the Australian Privacy Principles (APPs) under the Privacy Act 1988 (Cth). This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use the Building Clarity Pack services.</p>
+            <p>Vigs Project Management ("we", "us", "our") is committed to protecting your personal information in accordance with the Australian Privacy Principles (APPs) under the Privacy Act 1988 (Cth). This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use the Building Clarity Pack services.</p>
 
             <h2 className="text-2xl font-display text-foreground mt-10">2. Information We Collect</h2>
             <p>We may collect the following types of personal information:</p>
@@ -86,7 +86,7 @@ const PrivacyPolicy = () => {
 
             <h2 className="text-2xl font-display text-foreground mt-10">11. Contact Us</h2>
             <p>If you have questions or concerns about this Privacy Policy or wish to exercise your rights, contact us at:</p>
-            <p>Vigs Project Management<br />Email: info@vigspm.com.au</p>
+            <p>Vigs Project Management<br />Email: office@vigsprojectmanagement.com.au</p>
           </div>
         </div>
       </div>
