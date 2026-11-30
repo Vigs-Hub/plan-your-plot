@@ -25,3 +25,8 @@
 - [x] Verify four pages’ browser metadata uniqueness, server rendering of three routes, zero server-render development attributes and nine passing regression tests; preserve protected content byte-for-byte.
 - [ ] Inspect production dist files and exercise hydration against generated output — blocked because the automatic build reports build OK but exposes no dist folder, and manual project builds are prohibited in this environment. No production output file list or hydration verdict can be verified yet.
 - Assessment raw HTML intentionally remains the untouched shell with no canonical, following items 1 and 9c; its own metadata and canonical are verified after JavaScript runs. This cannot also satisfy item 7’s raw-HTML canonical requirement.
+
+## Pre-render build failure (unpublished)
+
+- [x] Fix the server bundle's CommonJS interoperability for react-helmet-async without changing dependency versions.
+- [x] Run existing regression tests (9 passed) and check the automatic build result (build OK at 2026-11-30T04:01:08Z); do not publish.

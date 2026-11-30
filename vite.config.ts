@@ -26,6 +26,8 @@ function prerender(): Plugin {
           mode: "production",
           plugins: [react()],
           resolve: { alias: { "@": path.resolve(projectRoot, "src") } },
+          // Bundle Helmet so Vite converts its CommonJS exports for the Node ESM renderer.
+          ssr: { noExternal: ["react-helmet-async"] },
           define: { "process.env.NODE_ENV": JSON.stringify("production") },
           esbuild: { jsx: "automatic", jsxDev: false },
           build: {
