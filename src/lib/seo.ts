@@ -23,12 +23,12 @@ export const pageMetadata = {
   },
   "/property-development-feasibility-report": {
     url: "https://www.buildingclaritypack.com.au/property-development-feasibility-report",
-    title: "Property Development Feasibility Report NSW | Building Clarity Pack",
+    title: "Property Development Feasibility Report NSW",
     description: "A property development feasibility report for NSW sites: services, survey, geotech, planning controls, overlays, concept options and yield ranges.",
   },
   "/can-i-build-a-duplex-on-my-land-nsw": {
     url: "https://www.buildingclaritypack.com.au/can-i-build-a-duplex-on-my-land-nsw",
-    title: "Can I Build a Duplex on My Land in NSW? | Building Clarity Pack",
+    title: "Can I Build a Duplex on My Land in NSW?",
     description: "Whether you can build a duplex in NSW depends on zoning, lot size and width, council controls, the Low Rise Housing Diversity Code, overlays and services.",
   }
 } as const;

@@ -86,7 +86,7 @@ const PrivacyPolicy = () => {
 
             <h2 className="text-2xl font-display text-foreground mt-10">11. Contact Us</h2>
             <p>If you have questions or concerns about this Privacy Policy or wish to exercise your rights, contact us at:</p>
-            <p>Vigs Project Management<br />Email: office@vigsprojectmanagement.com.au</p>
+            <p>Vigs Project Management<br />ABN 82 691 676 678<br />Email: office@vigsprojectmanagement.com.au</p>
           </div>
         </div>
       </div>

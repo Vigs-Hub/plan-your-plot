@@ -63,7 +63,7 @@ const TermsOfService = () => {
 
             <h2 className="text-2xl font-display text-foreground mt-10">12. Contact</h2>
             <p>For questions about these Terms, contact us at:</p>
-            <p>Vigs Project Management<br />Email: office@vigsprojectmanagement.com.au</p>
+            <p>Vigs Project Management<br />ABN 82 691 676 678<br />Email: office@vigsprojectmanagement.com.au</p>
           </div>
         </div>
       </div>
