@@ -11,6 +11,8 @@ import TermsOfService from "./pages/TermsOfService";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import ChatWidget from "./components/ChatWidget";
 import ClientOnly from "./components/ClientOnly";
+import PropertyDevelopmentFeasibilityReport from "./pages/PropertyDevelopmentFeasibilityReport";
+import CanIBuildADuplexNSW from "./pages/CanIBuildADuplexNSW";
 
 const queryClient = new QueryClient();
 
@@ -24,6 +26,8 @@ export const AppRoutes = () => (
             <Route path="/request-assessment" element={<RequestAssessment />} />
             <Route path="/terms-of-service" element={<TermsOfService />} />
             <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+            <Route path="/property-development-feasibility-report" element={<PropertyDevelopmentFeasibilityReport />} />
+            <Route path="/can-i-build-a-duplex-on-my-land-nsw" element={<CanIBuildADuplexNSW />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />
           </Routes>

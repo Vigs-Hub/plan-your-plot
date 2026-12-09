@@ -3,7 +3,7 @@ import { HelmetProvider, type HelmetServerState } from "react-helmet-async";
 import { StaticRouter } from "react-router-dom/server";
 import { AppRoutes } from "./App";
 
-export const routes = ["/", "/privacy-policy", "/terms-of-service"];
+export const routes = ["/", "/privacy-policy", "/terms-of-service", "/property-development-feasibility-report", "/can-i-build-a-duplex-on-my-land-nsw"];
 
 export function render(url: string) {
   const helmetContext: { helmet?: HelmetServerState } = {};

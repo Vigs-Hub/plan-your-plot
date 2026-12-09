@@ -17,10 +17,10 @@ describe("Requested SEO rules", () => {
       expect(pageMetadata[route].url).toBe(canonical);
     });
   }
-  test("the sitemap lists exactly four destinations with the supplied change date", () => {
+  test("the sitemap retains four destinations and adds both articles with their change date", () => {
     const sitemap = readFileSync("public/sitemap.xml", "utf8");
-    expect([...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(match => match[1])).toEqual(destinations.map(([, url]) => url));
-    expect([...sitemap.matchAll(/<lastmod>(.*?)<\/lastmod>/g)].map(match => match[1])).toEqual(Array(4).fill("2026-11-30"));
+    expect([...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(match => match[1])).toEqual([...destinations.map(([, url]) => url), "https://www.buildingclaritypack.com.au/property-development-feasibility-report", "https://www.buildingclaritypack.com.au/can-i-build-a-duplex-on-my-land-nsw"]);
+    expect([...sitemap.matchAll(/<lastmod>(.*?)<\/lastmod>/g)].map(match => match[1])).toEqual([...Array(4).fill("2026-11-30"), "2026-12-09", "2026-12-09"]);
   });
   test("schema references VIGS without adding business or contact data", () => {
     for (const page of Object.values(pageMetadata)) {

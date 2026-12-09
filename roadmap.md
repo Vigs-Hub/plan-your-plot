@@ -37,3 +37,11 @@
 
 - [x] Fix the server bundle's CommonJS interoperability for react-helmet-async without changing dependency versions.
 - [x] Run existing regression tests (9 passed) and check the automatic build result (build OK at 2026-11-30T04:01:08Z); do not publish.
+
+## December 9 articles, assets and page-speed update (unpublished)
+- [x] Add both exact-copy articles, route metadata, FAQ graphs and pre-render routes.
+- [x] Add home FAQ links, footer links, sitemap and llms entries.
+- [x] Install supplied assets, local fonts, responsive hero and deferred chat loader; preserve protected content.
+- [x] Run regression tests (29 passed, one artifact-only test skipped) and desktop/mobile article, FAQ, table, asset and enquiry checks.
+- [x] Verify automatic build reports build OK; prepare one requested-change commit on main without publishing.
+- [ ] Inspect actual production dist and verify production hydration — automatic checks expose no dist locally and manual project builds are prohibited; direct server-render and browser checks passed instead.

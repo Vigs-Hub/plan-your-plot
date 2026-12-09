@@ -4,6 +4,20 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
+import { Link } from "react-router-dom";
+
+const answerLinks: Record<string, { text: string; href: string }> = {
+  "What can I build on my land?": { text: "Site Feasibility & Protection Pack", href: "/property-development-feasibility-report" },
+  "Can I build a duplex on my land?": { text: "your site's planning controls", href: "/can-i-build-a-duplex-on-my-land-nsw" },
+};
+
+function linkedAnswer(faq: { question: string; answer: string }) {
+  const link = answerLinks[faq.question];
+  if (!link) return faq.answer;
+  const index = faq.answer.indexOf(link.text);
+  if (index < 0) return faq.answer;
+  return <>{faq.answer.slice(0, index)}<Link to={link.href} className="text-primary hover:underline">{link.text}</Link>{faq.answer.slice(index + link.text.length)}</>;
+}
 
 export const faqs = [
   {
@@ -72,7 +86,7 @@ const FAQ = () => {
                 {faq.question}
               </AccordionTrigger>
               <AccordionContent forceMount className="text-foreground/70 pb-5 [[data-state=closed]_&]:hidden">
-                {faq.answer}
+                {linkedAnswer(faq)}
               </AccordionContent>
             </AccordionItem>
           ))}

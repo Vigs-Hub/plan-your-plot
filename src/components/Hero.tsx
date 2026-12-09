@@ -1,16 +1,12 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Shield, CheckCircle } from "lucide-react";
 import { Link } from "react-router-dom";
-import heroBackground from "@/assets/hero-background.jpg";
 
 const Hero = () => {
   return (
     <section className="relative min-h-[90vh] flex items-center overflow-hidden">
       {/* Background image */}
-      <div 
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: `url(${heroBackground})` }}
-      />
+      <img src="/images/hero-1280.webp" srcSet="/images/hero-640.webp 640w, /images/hero-1280.webp 1280w, /images/hero-1920.webp 1920w" sizes="100vw" alt="" width="1920" height="1080" fetchPriority="high" loading="eager" decoding="async" className="absolute inset-0 w-full h-full object-cover" />
       {/* Dark overlay for text readability */}
       <div className="absolute inset-0 bg-foreground/60" />
       

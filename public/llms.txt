@@ -23,3 +23,5 @@
 - Request a site assessment: https://www.buildingclaritypack.com.au/request-assessment
 - Privacy policy: https://www.buildingclaritypack.com.au/privacy-policy
 - Terms of service: https://www.buildingclaritypack.com.au/terms-of-service
+- Property development feasibility report: https://www.buildingclaritypack.com.au/property-development-feasibility-report | A property development feasibility report for NSW sites: services, survey, geotech, planning controls, overlays, concept options and yield ranges.
+- Can I build a duplex on my land in NSW?: https://www.buildingclaritypack.com.au/can-i-build-a-duplex-on-my-land-nsw | Whether you can build a duplex in NSW depends on zoning, lot size and width, council controls, the Low Rise Housing Diversity Code, overlays and services.

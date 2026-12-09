@@ -1,0 +1,61 @@
+import { Helmet } from "react-helmet-async";
+import { Link } from "react-router-dom";
+import { pageMetadata, pageSchema } from "@/lib/seo";
+import { ReportArticle, ReportActions, ReportFAQ } from "@/components/ReportArticle";
+
+export const duplexFaqs = [
+  { question: "Can I build a duplex on my land in NSW?", answer: "It depends on your zoning, lot size and width, council controls, overlays and services. Since 1 July 2024, dual occupancies are permitted with consent in R2 zones across NSW, and they may be permitted in other zones under your council's LEP." },
+  { question: "What is the minimum lot size for a duplex in NSW?", answer: "It depends on the pathway. Under the Low Rise Housing Diversity Code it is the minimum your LEP sets for dual occupancies, or 400 m² if the LEP sets none. In low and mid-rise housing areas, the standard for a dual occupancy is 450 m²." },
+  { question: "How wide does my block need to be for a duplex?", answer: "Under the Low Rise Housing Diversity Code, at least 15 m at the building line, or 12 m where the lot only has vehicle access from a secondary road, parallel road or lane. In low and mid-rise housing areas the standard is 12 m." },
+  { question: "Can I build a duplex as complying development?", answer: "Yes, if the proposal meets the Low Rise Housing Diversity Code. The council's LEP must permit dual occupancies in the zone, the proposal must meet all the code's development standards and the Design Guide criteria, and it needs a Design Verification Statement from a qualified designer. Complying development can't be carried out on heritage items or in heritage conservation areas, and the code does not apply to unsewered land." },
+  { question: "Is a duplex the same as a dual occupancy?", answer: "In NSW planning terms, a duplex is usually a dual occupancy: two dwellings on one lot of land, either attached (sharing a common wall) or detached. A dual occupancy does not include a secondary dwelling." },
+  { question: "Does a flood or bushfire overlay stop me building a duplex?", answer: "Not always, but it can change the rules. The low and mid-rise housing policy does not apply to bushfire-prone land and some flood-prone land, and the Low Rise Housing Diversity Code has its own requirements for bushfire-prone land and flood control lots. The pack's constraint overlay review checks this for your site." },
+  { question: "Is my land in a low and mid-rise housing area?", answer: "These areas are residential zoned land within 800 metres walking distance of a nominated town centre or a nominated train, metro or light rail station in Greater Sydney, the Central Coast, the Lower Hunter and Newcastle, and Illawarra-Shoalhaven. The NSW Government's map is indicative only, so the legislation decides whether the policy applies to a specific property." },
+  { question: "How do I find out if a duplex will work on my site?", answer: "Request a site assessment. The Building Clarity Pack checks the planning controls, overlays, services, survey and geotechnical conditions for your land, and shows what councils will actually support." },
+];
+
+export const duplexRules = [
+  ["Where it applies", "R1, R2, R3 and RU5 zones, where the council's LEP permits dual occupancies", "R1, R2, R3 and R4 zones (where permitted) inside a low and mid-rise housing area"],
+  ["Minimum lot size", "The LEP minimum for dual occupancies, or 400 m² if the LEP sets none", "450 m²"],
+  ["Minimum lot width", "15 m at the building line, or 12 m where the only vehicle access is from a secondary road, parallel road or lane", "12 m"],
+  ["Maximum building height", "8.5 m", "9.5 m"],
+  ["Floor space", "Maximum gross floor area: 25% of the lot area plus 300 m² for lots of 400 m² to 2,000 m²; 800 m² for lots over 2,000 m²", "Maximum floor space ratio 0.65:1"],
+  ["Car parking", "At least 1 off-street space for each dwelling", "1 space per dwelling"],
+] as const;
+
+export default function CanIBuildADuplexNSW() {
+  const page = pageMetadata["/can-i-build-a-duplex-on-my-land-nsw"];
+  return <><Helmet>
+    <title>{page.title}</title><meta name="description" content={page.description} /><link rel="canonical" href={page.url} />
+    <meta property="og:title" content={page.title} /><meta property="og:description" content={page.description} /><meta property="og:url" content={page.url} />
+    <meta name="twitter:title" content={page.title} /><meta name="twitter:description" content={page.description} />
+    <script type="application/ld+json">{JSON.stringify(pageSchema(page, duplexFaqs))}</script>
+  </Helmet><ReportArticle title="Can I Build a Duplex on My Land in NSW?">
+    <p>Possibly, and in more places than before. Since 1 July 2024, dual occupancies (two dwellings on one lot, which is what most people mean by a duplex) are permitted with development consent in R2 low density residential zones across NSW. They may also be permitted in other zones, depending on your council's Local Environmental Plan.</p>
+    <p>Whether a duplex works on your land comes down to six things: your zoning, your lot size and width, your council's controls, whether the fast-track Low Rise Housing Diversity Code applies, overlays such as flood, bushfire and heritage, and the services available. The Building Clarity Pack checks each of these for your site.</p>
+    <ReportActions />
+    <h2>What decides whether you can build a duplex</h2>
+    <h3>Zoning</h3>
+    <p>Start with the zone. Dual occupancies are permitted with consent in R2 zones state-wide, and they may be permitted in other zones depending on the council's Local Environmental Plan (LEP). You can look up your zoning on the <a href="https://www.planningportal.nsw.gov.au/spatialviewer" className="text-primary hover:underline">NSW Planning Portal Spatial Viewer</a>.</p>
+    <h3>Lot size and width</h3>
+    <p>The minimum lot size and width depend on the approval pathway and on where your land is. Under the Low Rise Housing Diversity Code, the minimum lot size is the one your LEP sets for dual occupancies, or 400 m² if the LEP sets none, and the lot must be at least 15 m wide at the building line (12 m where the lot only has vehicle access from a secondary road, parallel road or lane). In the low and mid-rise housing areas, the standards for a dual occupancy are a minimum lot size of 450 m² and a minimum lot width of 12 m. The table below sets them side by side.</p>
+    <h3>Council controls</h3>
+    <p>Your council's LEP sets the zoning and development standards, and its Development Control Plan (DCP) adds more detailed design controls. Inside the low and mid-rise housing areas, the state's non-discretionary development standards (also called non-refusal standards) prevail over an equivalent standard in an LEP or DCP that is more onerous. If a proposal complies with a non-discretionary standard, the council cannot refuse the application on the grounds that it does not comply with that standard.</p>
+    <h3>The Low Rise Housing Diversity Code</h3>
+    <p>The Low Rise Housing Diversity Code allows well-designed dual occupancies, manor houses and terraces (up to 2 storeys) to be built under the fast-track complying development pathway. Dual occupancies can only be built as complying development in zones where the council's LEP permits them. A proposal must meet all the development standards in the code and the design criteria in the Low Rise Housing Diversity Design Guide, and it needs a Design Verification Statement from a qualified designer. Each new dual occupancy must have a frontage to a public road. If a proposal does not fit the code, a development application to the council is the usual alternative.</p>
+    <h3>The low and mid-rise housing reforms</h3>
+    <p>The NSW Low and Mid-Rise Housing Policy started in two stages. Stage 1 began on 1 July 2024 and permitted dual occupancies and semi-detached homes in the R2 low density residential zone across all of NSW. Stage 2 began on 28 February 2025 and added new planning controls in low and mid-rise housing areas: residential zoned land within 800 metres walking distance of a nominated town centre or the entrance of a nominated train, metro or light rail station, in Greater Sydney, the Central Coast, the Lower Hunter and Newcastle, and Illawarra-Shoalhaven. The NSW Government publishes an indicative map, but it can't factor in individual property constraints, so the legislation decides whether the policy applies to a specific property.</p>
+    <h3>Overlays</h3>
+    <p>Overlays can rule out or reshape a duplex. The low and mid-rise housing policy does not apply to sites affected by certain hazards and constraints, such as bushfire-prone land and some flood-prone land. Complying development under the code can't be carried out on state or locally listed heritage items or in heritage conservation areas, and the code has its own requirements for bushfire-prone land and flood control lots. Our constraint overlay review maps flood, bushfire, heritage and other overlays for your site.</p>
+    <h3>Services</h3>
+    <p>A second dwelling needs services. The Low Rise Housing Diversity Code does not apply to unsewered land, and the location of sewer, water, gas, electrical and NBN assets affects where two dwellings can sit on a lot. The pack includes a DBYD (Dial Before You Dig) search and maps the sewer location and depth, the water main location, gas infrastructure, electrical mains and NBN assets.</p>
+    <h2>NSW duplex rules at a glance</h2>
+    <div className="overflow-x-auto mb-4"><table className="w-full min-w-[700px] border-collapse text-base text-left"><thead className="bg-accent/20"><tr>{["Rule", "Low Rise Housing Diversity Code (complying development)", "Low and mid-rise housing areas"].map(label => <th key={label} scope="col" className="border border-border p-4 align-top font-semibold">{label}</th>)}</tr></thead><tbody>{duplexRules.map(([rule, code, area]) => <tr key={rule}><th scope="row" className="border border-border p-4 align-top font-medium">{rule}</th><td className="border border-border p-4 align-top">{code}</td><td className="border border-border p-4 align-top">{area}</td></tr>)}</tbody></table></div>
+    <div className="text-sm text-muted-foreground"><p>Checked 9 Dec 2026</p><p>Sources: <a href="https://www.planning.nsw.gov.au/the-planning-system/housing/low-and-mid-rise-housing-policy/summary-of-key-provisions" className="text-primary hover:underline">Low and Mid-Rise Housing Policy summary of key provisions</a>, <a href="https://www.planning.nsw.gov.au/the-planning-system/housing/low-rise-housing-diversity/low-rise-housing-diversity-code" className="text-primary hover:underline">Low-Rise Housing Diversity Code</a> and its <a href="https://www.planning.nsw.gov.au/sites/default/files/2026-10/summary-of-low-rise-housing-diversity-code-development-standards-dual-occupancies.pdf" className="text-primary hover:underline">development standards summary table for dual occupancies</a>, all on the NSW Government planning website. These are general rules only. Site-specific controls apply, so confirm them for your land before you rely on them.</p></div>
+    <h2>How the Building Clarity Pack answers the duplex question for your site</h2>
+    <p>Rules tell you what might be possible. Your site decides what is. The pack combines a town planning controls summary, a constraint overlay review, services and DBYD information, a detailed feature and level survey and a geotechnical report, then gives you practical architect concept options, yield ranges and what councils will actually support.</p>
+    <p>You walk away knowing whether a duplex is realistic on your land, what stands in the way, and your next steps, whether you proceed to design, seek DA approval, or decide to hold off. Read more about what our <Link to="/property-development-feasibility-report" className="text-primary hover:underline">property development feasibility report</Link> covers.</p>
+    <p>If you are also thinking about subdividing, see Subdivision Help's guide: <a href="https://www.subdivisionhelp.com.au/can-i-subdivide-my-property-nsw" className="text-primary hover:underline">Can I subdivide my property in NSW?</a></p>
+    <ReportActions /><ReportFAQ faqs={duplexFaqs} />
+  </ReportArticle></>;
+}

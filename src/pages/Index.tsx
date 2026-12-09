@@ -15,6 +15,7 @@ const Index = () => {
   return (
     <>
       <Helmet>
+        <link rel="preload" as="image" href="/images/hero-1280.webp" imageSrcSet="/images/hero-640.webp 640w, /images/hero-1280.webp 1280w, /images/hero-1920.webp 1920w" imageSizes="100vw" fetchPriority="high" />
         <title>{page.title}</title>
         <meta name="description" content={page.description} />
         <link rel="canonical" href={page.url} />

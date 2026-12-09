@@ -14,8 +14,8 @@ export default {
     },
     extend: {
       fontFamily: {
-        display: ['Instrument Serif', 'serif'],
-        body: ['DM Sans', 'sans-serif'],
+        display: ['Instrument Serif', 'Instrument Serif Fallback', 'serif'],
+        body: ['DM Sans', 'DM Sans Fallback', 'sans-serif'],
       },
       colors: {
         border: "hsl(var(--border))",
