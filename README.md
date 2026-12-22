@@ -1,73 +1,113 @@
-# Welcome to your Lovable project
+# Clarity Pack -  - Riley Project Management
 
-## Project info
+FUNNEL 3
+What Can I Build on My Site? – Basic Town Planning + Protection Reports
+Positioning
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+This is pre-design certainty.
 
-## How can I edit this code?
+Before you spend:
 
-There are several ways of editing your application.
+$10k–$30k on architects
 
-**Use Lovable**
+Months in redesign loops
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+Or discover fatal site constraints
 
-Changes made via Lovable will be committed automatically to this repo.
+You need constraint truth, not opinions.
 
-**Use your preferred IDE**
+Who This Is For
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+Property owners
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Small developers
 
-Follow these steps:
+Investors assessing feasibility
+
+Buyers pre-purchase
+
+Builders scoping sites for clients
+
+What’s Included (Protection-First Approach)
+
+Site & Services Intelligence
+
+DBYD (Dial Before You Dig)
+
+Sewer location & depth
+
+Water main location
+
+Gas infrastructure
+
+Electrical mains
+
+NBN assets
+
+Physical & Planning Reality
+
+Detailed feature & level survey
+
+Geotechnical report (buildability + cost risk)
+
+Town planning controls summary
+
+Constraint overlay review (flood, bushfire, heritage, etc.)
+
+Design Direction
+
+Practical architect concept options
+
+Yield ranges (not fantasy numbers)
+
+What councils will actually support
+
+Why This Matters
+
+This stops:
+
+Consultants “discovering” problems later
+
+Designs that can’t be approved
+
+Structural or servicing cost blowouts
+
+False feasibility assumptions
+
+What You Walk Away With
+
+Clear build potential
+
+Known constraints
+
+Known risks
+
+Known next steps
+
+CTA
+
+Get a Site Feasibility & Protection Pack
+(Flat-fee entry service → credited if we proceed to design, DA, or build)
+
+This project was built with [Lovable](https://lovable.dev).
+
+**Live app**: https://plan-your-plot.lovable.app
+
+## Build with Lovable
+
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/d6658da0-ebcc-4133-b47e-43c76b0dba81).
+
+- **Ship faster**: describe what you want to build and Lovable handles the code.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+
+## Development
+
+Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
+git clone <this-repository-url>
+cd <repository-name>
 npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
 npm run dev
 ```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
